@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/recommendations">Recommendation</a>
+    <a href="/market">Market Places</a>
+    <a href="/contact">Contact</a>
+</div>
+
+<div class="main-container">
+    
+
+    <h2>🌾 Smart Crop Recommendation</h2>
+
+    <form method="POST" action="/recommendations">
+
+    <label>Taluka</label>
+    <select name="taluka" required>
+        {% for t in talukas %}
+        <option value="{{ t }}">{{ t }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    <label>Soil Type</label>
+    <select name="soil" required>
+        {% for s in soils %}
+        <option value="{{ s }}">{{ s }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    <label>Season</label>
+    <select name="season" required>
+        {% for s in seasons %}
+        <option value="{{ s }}">{{ s }}</option>
+        {% endfor %}
+    </select>
+
+    <br><br><br>
+    
+
+{% if crop %}
+<h3>Recommended Crop: {{ crop }}</h3>
+<h3>Recommended Variety: {{ variety }}</h3>
+<h3>Recommended Fertilizer: {{ fertilizer }}</h3>
+{% endif %}
+
+
+   <center> <button type="submit">Get Recommendation</button></center>
+
+</form>
+</div>
+
+
+</body>
+</html>

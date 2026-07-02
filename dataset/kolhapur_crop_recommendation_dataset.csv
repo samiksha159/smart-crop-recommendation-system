@@ -1,0 +1,1001 @@
+Taluka,Soil_Type,Season,Crop,Crop_Variety,Recommended_Fertilizer
+Shahuwadi,Black,Rabi,Wheat,MACS 6222,Compost
+Karveer,Black,Rabi,Sugarcane,Co 86032,Urea + DAP
+Gaganbawda,Laterite,Kharif,Groundnut,TMV 7,Gypsum
+Karveer,Alluvial,Rabi,Chickpea,Digvijay,DAP
+Kagal,Laterite,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Gadhinglaj,Black,Rabi,Chickpea,Vijay,DAP
+Panhala,Black,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Ajra,Alluvial,Rabi,Soybean,MAUS 71,DAP
+Bhudargad,Red,Kharif,Rice,IR 64,Urea
+Panhala,Laterite,Rabi,Rice,Sahyadri,Urea
+Hatkanangale,Black,Kharif,Wheat,MACS 6222,Compost
+Kagal,Red,Rabi,Wheat,Lok 1,Urea + DAP
+Shirol,Laterite,Rabi,Tur,BDS 1,DAP
+Shirol,Black,Kharif,Chickpea,Vijay,DAP
+Bhudargad,Black,Kharif,Tur,BSMR 736,Organic Compost
+Radhanagari,Black,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Shahuwadi,Red,Kharif,Soybean,MAUS 71,DAP
+Gaganbawda,Laterite,Kharif,Wheat,Lok 1,Urea + DAP
+Shirol,Alluvial,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Hatkanangale,Alluvial,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Bhudargad,Red,Kharif,Tur,BDS 1,NPK 12:32:16
+Kagal,Laterite,Kharif,Groundnut,TAG 24,Gypsum
+Radhanagari,Laterite,Kharif,Chickpea,Digvijay,DAP
+Panhala,Alluvial,Rabi,Rice,IR 64,NPK 10:26:26
+Karveer,Alluvial,Kharif,Wheat,Lok 1,Urea + DAP
+Shirol,Alluvial,Rabi,Wheat,MACS 6222,Urea + DAP
+Shahuwadi,Laterite,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Gadhinglaj,Black,Rabi,Soybean,JS 9305,Single Super Phosphate
+Gaganbawda,Black,Rabi,Rice,IR 64,Organic Compost
+Kagal,Red,Rabi,Rice,IR 64,Organic Compost
+Shirol,Alluvial,Rabi,Wheat,Lok 1,NPK 20:20:0
+Panhala,Black,Rabi,Groundnut,JL 24,NPK 20:20:0
+Radhanagari,Red,Kharif,Groundnut,JL 24,Gypsum
+Shirol,Alluvial,Rabi,Groundnut,JL 24,NPK 20:20:0
+Hatkanangale,Laterite,Kharif,Groundnut,TMV 7,Gypsum
+Hatkanangale,Red,Kharif,Soybean,JS 9305,DAP
+Hatkanangale,Alluvial,Kharif,Soybean,JS 335,Single Super Phosphate
+Hatkanangale,Red,Kharif,Sugarcane,Co 94008,NPK 14:28:14
+Bhudargad,Laterite,Kharif,Groundnut,JL 24,NPK 20:20:0
+Radhanagari,Red,Rabi,Maize,NK 6240,NPK 19:19:19
+Chandgad,Alluvial,Rabi,Rice,Indrayani,NPK 10:26:26
+Shirol,Black,Kharif,Groundnut,TMV 7,Single Super Phosphate
+Panhala,Red,Kharif,Soybean,JS 335,NPK 12:32:16
+Kagal,Red,Rabi,Chickpea,Digvijay,DAP
+Shahuwadi,Alluvial,Rabi,Rice,Indrayani,Organic Compost
+Radhanagari,Laterite,Rabi,Wheat,MACS 6222,Urea + DAP
+Bhudargad,Black,Kharif,Rice,Sahyadri,Urea
+Radhanagari,Laterite,Kharif,Rice,IR 64,NPK 10:26:26
+Gaganbawda,Black,Rabi,Maize,NK 6240,NPK 20:20:0
+Hatkanangale,Black,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Shahuwadi,Alluvial,Kharif,Rice,Sahyadri,Urea
+Gadhinglaj,Alluvial,Rabi,Tur,BSMR 736,Organic Compost
+Karveer,Red,Rabi,Chickpea,Vijay,DAP
+Kagal,Laterite,Rabi,Wheat,Lok 1,Compost
+Kagal,Red,Kharif,Soybean,JS 9305,Single Super Phosphate
+Karveer,Black,Kharif,Maize,DHM 117,NPK 19:19:19
+Radhanagari,Black,Rabi,Tur,BSMR 736,DAP
+Chandgad,Red,Kharif,Tur,ICPL 87119,NPK 12:32:16
+Hatkanangale,Red,Kharif,Rice,Sahyadri,Urea
+Shahuwadi,Red,Rabi,Groundnut,JL 24,NPK 20:20:0
+Panhala,Red,Rabi,Rice,Sahyadri,NPK 10:26:26
+Ajra,Red,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Bhudargad,Laterite,Kharif,Soybean,JS 335,DAP
+Ajra,Laterite,Kharif,Soybean,MAUS 71,DAP
+Bhudargad,Alluvial,Kharif,Chickpea,JAKI 9218,NPK 12:32:16
+Gaganbawda,Laterite,Rabi,Rice,IR 64,Organic Compost
+Gadhinglaj,Alluvial,Rabi,Soybean,MAUS 71,DAP
+Radhanagari,Laterite,Rabi,Groundnut,JL 24,Single Super Phosphate
+Radhanagari,Alluvial,Kharif,Groundnut,JL 24,NPK 20:20:0
+Karveer,Laterite,Rabi,Tur,BDS 1,DAP
+Shahuwadi,Black,Rabi,Maize,DHM 117,Urea
+Hatkanangale,Red,Kharif,Soybean,JS 335,Single Super Phosphate
+Shirol,Black,Kharif,Rice,Sahyadri,NPK 10:26:26
+Shirol,Black,Rabi,Groundnut,JL 24,NPK 20:20:0
+Gaganbawda,Laterite,Rabi,Tur,BDS 1,Organic Compost
+Shirol,Black,Kharif,Groundnut,JL 24,Gypsum
+Karveer,Alluvial,Rabi,Groundnut,JL 24,Gypsum
+Shirol,Alluvial,Rabi,Groundnut,JL 24,Single Super Phosphate
+Karveer,Red,Kharif,Tur,BSMR 736,Organic Compost
+Chandgad,Red,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Radhanagari,Black,Rabi,Rice,Indrayani,Urea
+Hatkanangale,Alluvial,Kharif,Tur,ICPL 87119,Organic Compost
+Gaganbawda,Red,Kharif,Wheat,Lok 1,Urea + DAP
+Kagal,Red,Kharif,Soybean,JS 9305,NPK 12:32:16
+Hatkanangale,Black,Rabi,Groundnut,JL 24,Gypsum
+Chandgad,Red,Rabi,Chickpea,Digvijay,Urea
+Gadhinglaj,Laterite,Rabi,Maize,NK 6240,Urea
+Radhanagari,Black,Kharif,Chickpea,Vijay,DAP
+Shahuwadi,Laterite,Kharif,Groundnut,TMV 7,Gypsum
+Gadhinglaj,Black,Rabi,Chickpea,Vijay,NPK 12:32:16
+Kagal,Black,Rabi,Wheat,Lok 1,Compost
+Hatkanangale,Alluvial,Kharif,Rice,IR 64,Organic Compost
+Gadhinglaj,Laterite,Rabi,Wheat,HD 2189,Urea + DAP
+Shahuwadi,Red,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Chandgad,Alluvial,Rabi,Chickpea,Vijay,DAP
+Shirol,Black,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Panhala,Red,Kharif,Chickpea,Digvijay,Urea
+Bhudargad,Laterite,Kharif,Tur,ICPL 87119,DAP
+Gadhinglaj,Red,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Kagal,Red,Rabi,Rice,IR 64,NPK 10:26:26
+Kagal,Laterite,Rabi,Rice,IR 64,Urea
+Karveer,Laterite,Kharif,Soybean,JS 9305,NPK 12:32:16
+Radhanagari,Black,Rabi,Groundnut,TAG 24,Single Super Phosphate
+Bhudargad,Black,Rabi,Maize,Pioneer 3396,Urea
+Gadhinglaj,Laterite,Kharif,Sugarcane,Co 86032,Urea + DAP
+Gaganbawda,Alluvial,Kharif,Sugarcane,Co 94008,NPK 14:28:14
+Bhudargad,Alluvial,Rabi,Maize,Pioneer 3396,NPK 19:19:19
+Chandgad,Black,Kharif,Sugarcane,Co 86032,NPK 19:19:19
+Shirol,Red,Kharif,Groundnut,JL 24,Gypsum
+Kagal,Laterite,Kharif,Maize,DHM 117,NPK 20:20:0
+Chandgad,Black,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Bhudargad,Black,Rabi,Tur,BSMR 736,Organic Compost
+Panhala,Alluvial,Kharif,Soybean,JS 335,NPK 12:32:16
+Chandgad,Black,Rabi,Tur,BSMR 736,NPK 12:32:16
+Bhudargad,Laterite,Rabi,Rice,Indrayani,Organic Compost
+Shirol,Red,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Radhanagari,Red,Kharif,Chickpea,Vijay,Urea
+Bhudargad,Black,Kharif,Soybean,JS 335,DAP
+Shahuwadi,Red,Kharif,Maize,DHM 117,Urea
+Karveer,Black,Kharif,Soybean,JS 335,Single Super Phosphate
+Shirol,Alluvial,Kharif,Sugarcane,Co 94008,Urea + DAP
+Karveer,Laterite,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Gaganbawda,Alluvial,Kharif,Wheat,HD 2189,NPK 20:20:0
+Gadhinglaj,Laterite,Kharif,Wheat,Lok 1,Compost
+Gaganbawda,Red,Rabi,Soybean,JS 9305,NPK 12:32:16
+Karveer,Laterite,Rabi,Sugarcane,Co 86032,Urea + DAP
+Shirol,Laterite,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Shirol,Alluvial,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Radhanagari,Red,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Ajra,Black,Kharif,Chickpea,Digvijay,DAP
+Shirol,Laterite,Rabi,Rice,Sahyadri,Organic Compost
+Gadhinglaj,Red,Kharif,Tur,BSMR 736,DAP
+Gaganbawda,Black,Rabi,Wheat,Lok 1,Urea + DAP
+Shirol,Alluvial,Rabi,Tur,BDS 1,DAP
+Hatkanangale,Alluvial,Kharif,Chickpea,Vijay,Urea
+Gadhinglaj,Laterite,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Gadhinglaj,Laterite,Rabi,Soybean,JS 9305,Single Super Phosphate
+Bhudargad,Laterite,Kharif,Wheat,Lok 1,Urea + DAP
+Kagal,Alluvial,Kharif,Sugarcane,Co 86032,Urea + DAP
+Shirol,Red,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Shahuwadi,Red,Rabi,Chickpea,Vijay,Urea
+Shirol,Laterite,Rabi,Maize,Pioneer 3396,NPK 19:19:19
+Radhanagari,Alluvial,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Kagal,Black,Kharif,Groundnut,TMV 7,Gypsum
+Karveer,Alluvial,Kharif,Soybean,JS 335,NPK 12:32:16
+Hatkanangale,Red,Rabi,Sugarcane,CoM 0265,NPK 14:28:14
+Hatkanangale,Alluvial,Rabi,Wheat,Lok 1,NPK 20:20:0
+Gaganbawda,Red,Rabi,Tur,ICPL 87119,Organic Compost
+Shahuwadi,Alluvial,Kharif,Rice,Indrayani,NPK 10:26:26
+Shirol,Red,Rabi,Tur,BDS 1,Organic Compost
+Karveer,Laterite,Kharif,Wheat,Lok 1,Compost
+Chandgad,Red,Rabi,Rice,Sahyadri,Urea
+Bhudargad,Black,Kharif,Rice,IR 64,Urea
+Gaganbawda,Black,Kharif,Soybean,JS 9305,DAP
+Chandgad,Laterite,Rabi,Groundnut,JL 24,Gypsum
+Shahuwadi,Red,Rabi,Tur,BSMR 736,NPK 12:32:16
+Gaganbawda,Black,Rabi,Sugarcane,Co 94008,NPK 14:28:14
+Chandgad,Red,Rabi,Groundnut,JL 24,Single Super Phosphate
+Gadhinglaj,Red,Rabi,Chickpea,Vijay,NPK 12:32:16
+Karveer,Black,Rabi,Chickpea,Vijay,Urea
+Shirol,Alluvial,Rabi,Maize,Pioneer 3396,NPK 19:19:19
+Gadhinglaj,Alluvial,Rabi,Wheat,Lok 1,Compost
+Hatkanangale,Alluvial,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Hatkanangale,Laterite,Rabi,Soybean,JS 9305,Single Super Phosphate
+Chandgad,Black,Kharif,Chickpea,JAKI 9218,Urea
+Shahuwadi,Laterite,Rabi,Wheat,MACS 6222,Compost
+Ajra,Laterite,Rabi,Sugarcane,Co 86032,NPK 19:19:19
+Gadhinglaj,Alluvial,Rabi,Sugarcane,CoM 0265,NPK 14:28:14
+Panhala,Alluvial,Rabi,Soybean,JS 335,DAP
+Shahuwadi,Alluvial,Kharif,Groundnut,JL 24,Gypsum
+Gadhinglaj,Black,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Gaganbawda,Red,Kharif,Groundnut,TAG 24,NPK 20:20:0
+Karveer,Red,Rabi,Soybean,JS 335,NPK 12:32:16
+Kagal,Laterite,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Radhanagari,Laterite,Kharif,Groundnut,TMV 7,Gypsum
+Shirol,Laterite,Rabi,Wheat,Lok 1,Compost
+Karveer,Laterite,Rabi,Groundnut,JL 24,NPK 20:20:0
+Shahuwadi,Red,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Bhudargad,Black,Kharif,Tur,ICPL 87119,NPK 12:32:16
+Bhudargad,Alluvial,Rabi,Rice,Sahyadri,NPK 10:26:26
+Panhala,Laterite,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Sugarcane,Co 94008,Urea + DAP
+Karveer,Laterite,Rabi,Chickpea,JAKI 9218,DAP
+Kagal,Laterite,Rabi,Tur,BDS 1,NPK 12:32:16
+Shirol,Alluvial,Kharif,Rice,IR 64,Organic Compost
+Kagal,Black,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Bhudargad,Red,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Gadhinglaj,Laterite,Kharif,Wheat,HD 2189,NPK 20:20:0
+Chandgad,Alluvial,Kharif,Rice,Sahyadri,Urea
+Shirol,Black,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Kagal,Red,Rabi,Sugarcane,Co 94008,Urea + DAP
+Chandgad,Black,Kharif,Maize,Pioneer 3396,NPK 20:20:0
+Shahuwadi,Alluvial,Kharif,Groundnut,JL 24,NPK 20:20:0
+Panhala,Black,Rabi,Wheat,Lok 1,Urea + DAP
+Chandgad,Black,Kharif,Tur,BDS 1,DAP
+Hatkanangale,Alluvial,Kharif,Sugarcane,Co 94008,Urea + DAP
+Shirol,Alluvial,Rabi,Rice,IR 64,NPK 10:26:26
+Gadhinglaj,Black,Rabi,Rice,Sahyadri,Organic Compost
+Karveer,Laterite,Kharif,Rice,Indrayani,NPK 10:26:26
+Karveer,Black,Rabi,Maize,DHM 117,NPK 19:19:19
+Karveer,Black,Rabi,Maize,Pioneer 3396,Urea
+Radhanagari,Black,Kharif,Rice,Sahyadri,Urea
+Gadhinglaj,Red,Rabi,Wheat,Lok 1,NPK 20:20:0
+Gaganbawda,Black,Kharif,Rice,Sahyadri,Organic Compost
+Gadhinglaj,Laterite,Rabi,Groundnut,TAG 24,Single Super Phosphate
+Chandgad,Red,Kharif,Soybean,MAUS 71,Single Super Phosphate
+Radhanagari,Red,Kharif,Soybean,JS 9305,Single Super Phosphate
+Hatkanangale,Red,Rabi,Rice,IR 64,Organic Compost
+Karveer,Laterite,Rabi,Chickpea,Vijay,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Soybean,MAUS 71,DAP
+Kagal,Alluvial,Kharif,Groundnut,TMV 7,Gypsum
+Ajra,Alluvial,Kharif,Chickpea,JAKI 9218,DAP
+Radhanagari,Laterite,Rabi,Maize,Pioneer 3396,Urea
+Shirol,Alluvial,Rabi,Soybean,JS 9305,Single Super Phosphate
+Gaganbawda,Black,Rabi,Soybean,MAUS 71,DAP
+Gaganbawda,Black,Rabi,Soybean,JS 335,DAP
+Gadhinglaj,Black,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Gadhinglaj,Laterite,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Karveer,Red,Rabi,Wheat,Lok 1,NPK 20:20:0
+Chandgad,Black,Kharif,Wheat,MACS 6222,Compost
+Gadhinglaj,Red,Kharif,Tur,BSMR 736,NPK 12:32:16
+Gaganbawda,Black,Kharif,Maize,NK 6240,Urea
+Panhala,Alluvial,Kharif,Soybean,JS 335,DAP
+Gadhinglaj,Red,Rabi,Chickpea,Vijay,DAP
+Hatkanangale,Alluvial,Rabi,Chickpea,JAKI 9218,DAP
+Karveer,Laterite,Kharif,Maize,DHM 117,NPK 20:20:0
+Radhanagari,Red,Rabi,Soybean,JS 335,DAP
+Radhanagari,Red,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Shirol,Laterite,Kharif,Wheat,HD 2189,Urea + DAP
+Bhudargad,Red,Kharif,Tur,BDS 1,Organic Compost
+Hatkanangale,Red,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Gadhinglaj,Alluvial,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Kagal,Black,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Hatkanangale,Laterite,Rabi,Chickpea,Digvijay,Urea
+Kagal,Alluvial,Rabi,Tur,BDS 1,DAP
+Bhudargad,Laterite,Kharif,Chickpea,JAKI 9218,Urea
+Shahuwadi,Black,Rabi,Rice,IR 64,NPK 10:26:26
+Radhanagari,Black,Rabi,Maize,NK 6240,Urea
+Hatkanangale,Alluvial,Rabi,Rice,Sahyadri,NPK 10:26:26
+Shahuwadi,Laterite,Kharif,Sugarcane,Co 86032,Urea + DAP
+Ajra,Red,Kharif,Rice,IR 64,Urea
+Ajra,Alluvial,Rabi,Soybean,JS 9305,NPK 12:32:16
+Shirol,Laterite,Kharif,Maize,NK 6240,Urea
+Radhanagari,Laterite,Kharif,Groundnut,TMV 7,NPK 20:20:0
+Shahuwadi,Black,Rabi,Soybean,JS 9305,DAP
+Hatkanangale,Laterite,Rabi,Rice,Sahyadri,Organic Compost
+Panhala,Laterite,Kharif,Maize,DHM 117,NPK 19:19:19
+Hatkanangale,Alluvial,Rabi,Maize,Pioneer 3396,NPK 19:19:19
+Gadhinglaj,Laterite,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Ajra,Red,Kharif,Groundnut,TAG 24,NPK 20:20:0
+Chandgad,Laterite,Kharif,Soybean,JS 9305,DAP
+Hatkanangale,Black,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Gaganbawda,Black,Kharif,Groundnut,TMV 7,Gypsum
+Radhanagari,Laterite,Rabi,Soybean,MAUS 71,DAP
+Ajra,Laterite,Rabi,Maize,Pioneer 3396,Urea
+Bhudargad,Laterite,Rabi,Soybean,MAUS 71,Single Super Phosphate
+Kagal,Black,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Ajra,Laterite,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Kagal,Alluvial,Rabi,Chickpea,JAKI 9218,DAP
+Panhala,Laterite,Kharif,Tur,BSMR 736,DAP
+Kagal,Alluvial,Kharif,Wheat,Lok 1,Compost
+Bhudargad,Black,Kharif,Chickpea,JAKI 9218,Urea
+Gaganbawda,Black,Kharif,Soybean,MAUS 71,DAP
+Panhala,Black,Rabi,Groundnut,TMV 7,Single Super Phosphate
+Gadhinglaj,Laterite,Rabi,Sugarcane,Co 86032,NPK 19:19:19
+Gadhinglaj,Black,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Radhanagari,Alluvial,Rabi,Tur,BDS 1,Organic Compost
+Karveer,Alluvial,Rabi,Wheat,MACS 6222,Urea + DAP
+Gaganbawda,Alluvial,Kharif,Rice,Indrayani,Urea
+Shahuwadi,Black,Kharif,Soybean,JS 335,NPK 12:32:16
+Gadhinglaj,Black,Kharif,Wheat,Lok 1,NPK 20:20:0
+Karveer,Black,Rabi,Rice,Sahyadri,Organic Compost
+Karveer,Black,Rabi,Tur,BSMR 736,Organic Compost
+Ajra,Red,Rabi,Tur,BDS 1,NPK 12:32:16
+Radhanagari,Laterite,Rabi,Rice,Indrayani,Organic Compost
+Chandgad,Black,Rabi,Maize,NK 6240,Urea
+Radhanagari,Laterite,Rabi,Maize,Pioneer 3396,Urea
+Kagal,Alluvial,Kharif,Chickpea,JAKI 9218,Urea
+Chandgad,Red,Rabi,Wheat,MACS 6222,Urea + DAP
+Panhala,Alluvial,Rabi,Groundnut,JL 24,Single Super Phosphate
+Hatkanangale,Laterite,Rabi,Groundnut,JL 24,NPK 20:20:0
+Karveer,Laterite,Kharif,Wheat,MACS 6222,Compost
+Gadhinglaj,Laterite,Kharif,Soybean,JS 9305,Single Super Phosphate
+Gaganbawda,Black,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Gaganbawda,Alluvial,Rabi,Tur,BDS 1,Organic Compost
+Karveer,Black,Kharif,Soybean,JS 9305,DAP
+Ajra,Black,Rabi,Rice,IR 64,Organic Compost
+Bhudargad,Red,Rabi,Wheat,HD 2189,Urea + DAP
+Shahuwadi,Black,Rabi,Wheat,MACS 6222,Compost
+Radhanagari,Red,Rabi,Wheat,HD 2189,Urea + DAP
+Shirol,Red,Rabi,Soybean,JS 335,NPK 12:32:16
+Panhala,Red,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Kagal,Red,Rabi,Tur,ICPL 87119,DAP
+Kagal,Alluvial,Rabi,Soybean,JS 335,DAP
+Ajra,Red,Rabi,Tur,BSMR 736,NPK 12:32:16
+Ajra,Black,Rabi,Rice,Indrayani,NPK 10:26:26
+Chandgad,Red,Rabi,Rice,IR 64,NPK 10:26:26
+Karveer,Black,Kharif,Maize,Pioneer 3396,Urea
+Bhudargad,Laterite,Rabi,Rice,Sahyadri,Urea
+Shahuwadi,Black,Kharif,Groundnut,TAG 24,Gypsum
+Gaganbawda,Laterite,Kharif,Tur,BSMR 736,NPK 12:32:16
+Radhanagari,Alluvial,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Gaganbawda,Red,Kharif,Wheat,Lok 1,Urea + DAP
+Gaganbawda,Black,Rabi,Rice,Indrayani,Urea
+Radhanagari,Red,Rabi,Maize,Pioneer 3396,Urea
+Shirol,Alluvial,Kharif,Rice,Indrayani,NPK 10:26:26
+Kagal,Laterite,Rabi,Sugarcane,Co 94008,NPK 14:28:14
+Chandgad,Laterite,Rabi,Soybean,MAUS 71,DAP
+Ajra,Laterite,Kharif,Wheat,HD 2189,NPK 20:20:0
+Gadhinglaj,Black,Kharif,Chickpea,Vijay,NPK 12:32:16
+Radhanagari,Alluvial,Kharif,Groundnut,TAG 24,NPK 20:20:0
+Gaganbawda,Black,Kharif,Maize,Pioneer 3396,NPK 20:20:0
+Panhala,Red,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Bhudargad,Alluvial,Rabi,Rice,Indrayani,Organic Compost
+Gadhinglaj,Black,Kharif,Chickpea,Vijay,NPK 12:32:16
+Shirol,Laterite,Rabi,Rice,Sahyadri,Urea
+Chandgad,Laterite,Kharif,Rice,Indrayani,Urea
+Panhala,Black,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Bhudargad,Red,Kharif,Chickpea,Vijay,Urea
+Kagal,Black,Rabi,Maize,NK 6240,NPK 20:20:0
+Panhala,Laterite,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Karveer,Black,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Karveer,Alluvial,Kharif,Tur,BDS 1,NPK 12:32:16
+Hatkanangale,Black,Rabi,Soybean,JS 9305,NPK 12:32:16
+Shirol,Red,Kharif,Groundnut,TAG 24,Gypsum
+Ajra,Black,Rabi,Chickpea,JAKI 9218,DAP
+Gadhinglaj,Alluvial,Rabi,Tur,ICPL 87119,Organic Compost
+Bhudargad,Red,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Hatkanangale,Laterite,Rabi,Wheat,Lok 1,NPK 20:20:0
+Karveer,Laterite,Kharif,Rice,Sahyadri,NPK 10:26:26
+Panhala,Red,Kharif,Chickpea,JAKI 9218,Urea
+Bhudargad,Alluvial,Kharif,Soybean,JS 335,DAP
+Ajra,Laterite,Rabi,Rice,IR 64,Urea
+Hatkanangale,Red,Rabi,Wheat,HD 2189,Urea + DAP
+Kagal,Alluvial,Rabi,Maize,DHM 117,Urea
+Ajra,Black,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Chandgad,Alluvial,Kharif,Maize,NK 6240,NPK 19:19:19
+Chandgad,Laterite,Kharif,Tur,ICPL 87119,DAP
+Hatkanangale,Black,Rabi,Rice,Sahyadri,Urea
+Karveer,Laterite,Rabi,Chickpea,JAKI 9218,DAP
+Shirol,Alluvial,Rabi,Maize,NK 6240,NPK 20:20:0
+Karveer,Red,Rabi,Rice,Indrayani,Organic Compost
+Kagal,Alluvial,Rabi,Soybean,JS 9305,Single Super Phosphate
+Panhala,Black,Rabi,Groundnut,JL 24,Single Super Phosphate
+Ajra,Black,Rabi,Wheat,HD 2189,Compost
+Radhanagari,Laterite,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Gadhinglaj,Alluvial,Kharif,Rice,Indrayani,Urea
+Bhudargad,Laterite,Rabi,Maize,Pioneer 3396,Urea
+Bhudargad,Black,Rabi,Chickpea,Vijay,NPK 12:32:16
+Gaganbawda,Black,Rabi,Maize,NK 6240,Urea
+Radhanagari,Red,Rabi,Rice,Sahyadri,Organic Compost
+Karveer,Alluvial,Kharif,Groundnut,JL 24,Gypsum
+Chandgad,Laterite,Rabi,Sugarcane,Co 86032,Urea + DAP
+Gaganbawda,Black,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Gaganbawda,Red,Kharif,Groundnut,TMV 7,Single Super Phosphate
+Chandgad,Red,Kharif,Sugarcane,Co 94008,NPK 14:28:14
+Panhala,Red,Kharif,Maize,Pioneer 3396,Urea
+Shirol,Black,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Panhala,Red,Kharif,Chickpea,Vijay,NPK 12:32:16
+Bhudargad,Alluvial,Rabi,Wheat,HD 2189,NPK 20:20:0
+Ajra,Laterite,Rabi,Sugarcane,Co 94008,Urea + DAP
+Gaganbawda,Alluvial,Kharif,Maize,NK 6240,NPK 20:20:0
+Gaganbawda,Alluvial,Rabi,Chickpea,Digvijay,NPK 12:32:16
+Gaganbawda,Red,Kharif,Wheat,HD 2189,NPK 20:20:0
+Karveer,Alluvial,Kharif,Rice,Sahyadri,Urea
+Hatkanangale,Laterite,Kharif,Soybean,JS 335,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Soybean,JS 335,NPK 12:32:16
+Karveer,Black,Rabi,Wheat,MACS 6222,Urea + DAP
+Karveer,Alluvial,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Chandgad,Red,Rabi,Rice,IR 64,NPK 10:26:26
+Hatkanangale,Alluvial,Rabi,Chickpea,JAKI 9218,DAP
+Chandgad,Laterite,Rabi,Tur,ICPL 87119,DAP
+Kagal,Laterite,Rabi,Groundnut,JL 24,Gypsum
+Shahuwadi,Black,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Radhanagari,Red,Kharif,Maize,Pioneer 3396,Urea
+Gaganbawda,Red,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Radhanagari,Laterite,Rabi,Tur,BDS 1,DAP
+Chandgad,Black,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Bhudargad,Red,Rabi,Soybean,JS 9305,Single Super Phosphate
+Kagal,Alluvial,Rabi,Soybean,JS 335,DAP
+Gaganbawda,Black,Rabi,Chickpea,JAKI 9218,Urea
+Radhanagari,Alluvial,Kharif,Maize,DHM 117,NPK 20:20:0
+Bhudargad,Laterite,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Panhala,Alluvial,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Gadhinglaj,Alluvial,Rabi,Wheat,Lok 1,NPK 20:20:0
+Karveer,Red,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Ajra,Red,Kharif,Tur,ICPL 87119,Organic Compost
+Shirol,Laterite,Rabi,Rice,Indrayani,Urea
+Shirol,Black,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Gadhinglaj,Black,Kharif,Tur,BSMR 736,DAP
+Gaganbawda,Red,Kharif,Soybean,MAUS 71,DAP
+Bhudargad,Black,Rabi,Maize,NK 6240,NPK 20:20:0
+Bhudargad,Red,Kharif,Soybean,JS 335,Single Super Phosphate
+Chandgad,Laterite,Kharif,Groundnut,TMV 7,Gypsum
+Kagal,Alluvial,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Chandgad,Laterite,Rabi,Rice,IR 64,Organic Compost
+Hatkanangale,Black,Kharif,Soybean,JS 335,Single Super Phosphate
+Chandgad,Black,Kharif,Groundnut,TMV 7,Gypsum
+Kagal,Laterite,Rabi,Tur,BSMR 736,Organic Compost
+Karveer,Red,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Ajra,Laterite,Rabi,Chickpea,Digvijay,DAP
+Panhala,Alluvial,Kharif,Groundnut,TMV 7,Gypsum
+Panhala,Alluvial,Kharif,Rice,Sahyadri,Organic Compost
+Panhala,Black,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Karveer,Black,Kharif,Rice,Indrayani,Organic Compost
+Radhanagari,Red,Rabi,Soybean,JS 9305,Single Super Phosphate
+Kagal,Laterite,Rabi,Groundnut,JL 24,Gypsum
+Kagal,Laterite,Kharif,Soybean,JS 9305,DAP
+Gadhinglaj,Alluvial,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Shahuwadi,Black,Kharif,Soybean,JS 9305,Single Super Phosphate
+Karveer,Alluvial,Kharif,Rice,IR 64,Urea
+Hatkanangale,Black,Rabi,Chickpea,Digvijay,NPK 12:32:16
+Kagal,Laterite,Rabi,Tur,BDS 1,Organic Compost
+Bhudargad,Alluvial,Kharif,Chickpea,Vijay,DAP
+Karveer,Laterite,Rabi,Rice,Sahyadri,Urea
+Gaganbawda,Alluvial,Kharif,Rice,Sahyadri,Urea
+Shahuwadi,Alluvial,Rabi,Soybean,JS 9305,Single Super Phosphate
+Panhala,Laterite,Rabi,Chickpea,Vijay,DAP
+Karveer,Red,Kharif,Chickpea,Digvijay,DAP
+Panhala,Red,Rabi,Groundnut,JL 24,Single Super Phosphate
+Shirol,Alluvial,Kharif,Rice,Indrayani,NPK 10:26:26
+Panhala,Alluvial,Kharif,Tur,ICPL 87119,Organic Compost
+Gadhinglaj,Red,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Ajra,Black,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Panhala,Black,Rabi,Rice,Sahyadri,NPK 10:26:26
+Shirol,Laterite,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Kagal,Alluvial,Rabi,Sugarcane,Co 86032,NPK 19:19:19
+Kagal,Laterite,Rabi,Wheat,HD 2189,Urea + DAP
+Bhudargad,Red,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Bhudargad,Laterite,Kharif,Maize,NK 6240,NPK 20:20:0
+Gadhinglaj,Alluvial,Kharif,Sugarcane,Co 86032,NPK 19:19:19
+Gadhinglaj,Black,Kharif,Chickpea,Vijay,NPK 12:32:16
+Shirol,Alluvial,Kharif,Tur,BDS 1,NPK 12:32:16
+Kagal,Red,Kharif,Chickpea,JAKI 9218,NPK 12:32:16
+Shahuwadi,Laterite,Rabi,Chickpea,Vijay,Urea
+Bhudargad,Laterite,Rabi,Chickpea,JAKI 9218,DAP
+Bhudargad,Laterite,Rabi,Wheat,HD 2189,Compost
+Radhanagari,Alluvial,Kharif,Wheat,HD 2189,Compost
+Hatkanangale,Alluvial,Rabi,Rice,Sahyadri,NPK 10:26:26
+Panhala,Laterite,Kharif,Tur,BDS 1,Organic Compost
+Chandgad,Red,Kharif,Wheat,Lok 1,NPK 20:20:0
+Chandgad,Alluvial,Rabi,Tur,BDS 1,DAP
+Hatkanangale,Red,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Rice,Sahyadri,NPK 10:26:26
+Hatkanangale,Alluvial,Rabi,Maize,DHM 117,NPK 19:19:19
+Chandgad,Red,Rabi,Rice,Indrayani,Organic Compost
+Gadhinglaj,Black,Kharif,Rice,IR 64,Urea
+Kagal,Red,Kharif,Rice,Indrayani,Organic Compost
+Gadhinglaj,Alluvial,Rabi,Groundnut,TAG 24,Single Super Phosphate
+Shirol,Alluvial,Kharif,Rice,Indrayani,NPK 10:26:26
+Gaganbawda,Laterite,Kharif,Rice,Indrayani,Urea
+Hatkanangale,Alluvial,Rabi,Maize,NK 6240,Urea
+Radhanagari,Black,Rabi,Soybean,MAUS 71,Single Super Phosphate
+Bhudargad,Black,Kharif,Rice,IR 64,NPK 10:26:26
+Bhudargad,Alluvial,Rabi,Chickpea,Vijay,DAP
+Shirol,Laterite,Kharif,Chickpea,Vijay,NPK 12:32:16
+Kagal,Red,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Karveer,Black,Kharif,Maize,NK 6240,Urea
+Shahuwadi,Alluvial,Kharif,Tur,BSMR 736,NPK 12:32:16
+Shahuwadi,Alluvial,Kharif,Chickpea,Vijay,Urea
+Ajra,Alluvial,Rabi,Rice,IR 64,Organic Compost
+Panhala,Laterite,Rabi,Maize,NK 6240,NPK 20:20:0
+Shirol,Laterite,Rabi,Wheat,HD 2189,NPK 20:20:0
+Ajra,Laterite,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Gaganbawda,Red,Kharif,Rice,IR 64,Urea
+Panhala,Laterite,Rabi,Sugarcane,Co 86032,Urea + DAP
+Kagal,Alluvial,Rabi,Soybean,JS 9305,NPK 12:32:16
+Shahuwadi,Black,Kharif,Chickpea,JAKI 9218,DAP
+Radhanagari,Black,Rabi,Rice,IR 64,Urea
+Shahuwadi,Alluvial,Kharif,Tur,ICPL 87119,Organic Compost
+Bhudargad,Black,Rabi,Tur,BSMR 736,Organic Compost
+Hatkanangale,Alluvial,Kharif,Groundnut,TMV 7,Gypsum
+Kagal,Red,Kharif,Rice,Sahyadri,Urea
+Hatkanangale,Alluvial,Rabi,Chickpea,Vijay,NPK 12:32:16
+Hatkanangale,Alluvial,Rabi,Sugarcane,Co 94008,Urea + DAP
+Hatkanangale,Red,Rabi,Chickpea,Digvijay,NPK 12:32:16
+Radhanagari,Black,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Bhudargad,Red,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Karveer,Black,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Karveer,Black,Kharif,Chickpea,Digvijay,DAP
+Shirol,Laterite,Rabi,Chickpea,Digvijay,DAP
+Gadhinglaj,Alluvial,Rabi,Soybean,JS 335,Single Super Phosphate
+Radhanagari,Laterite,Rabi,Chickpea,Vijay,Urea
+Karveer,Laterite,Kharif,Rice,Indrayani,Urea
+Chandgad,Red,Kharif,Rice,IR 64,NPK 10:26:26
+Shirol,Laterite,Rabi,Groundnut,JL 24,Gypsum
+Radhanagari,Red,Kharif,Chickpea,Vijay,NPK 12:32:16
+Radhanagari,Alluvial,Kharif,Rice,Indrayani,Organic Compost
+Ajra,Alluvial,Kharif,Wheat,MACS 6222,Compost
+Chandgad,Laterite,Kharif,Tur,BSMR 736,NPK 12:32:16
+Chandgad,Laterite,Rabi,Wheat,HD 2189,Compost
+Kagal,Red,Kharif,Tur,ICPL 87119,Organic Compost
+Chandgad,Laterite,Kharif,Groundnut,JL 24,NPK 20:20:0
+Chandgad,Laterite,Kharif,Chickpea,JAKI 9218,Urea
+Kagal,Red,Kharif,Rice,Indrayani,Urea
+Kagal,Alluvial,Rabi,Chickpea,JAKI 9218,Urea
+Shirol,Black,Kharif,Chickpea,Vijay,DAP
+Hatkanangale,Alluvial,Rabi,Chickpea,Digvijay,DAP
+Gadhinglaj,Alluvial,Kharif,Tur,BSMR 736,Organic Compost
+Bhudargad,Black,Kharif,Maize,DHM 117,NPK 20:20:0
+Gadhinglaj,Alluvial,Rabi,Wheat,HD 2189,NPK 20:20:0
+Hatkanangale,Red,Rabi,Soybean,JS 335,Single Super Phosphate
+Shirol,Red,Rabi,Maize,NK 6240,Urea
+Gadhinglaj,Red,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Gaganbawda,Laterite,Kharif,Maize,DHM 117,NPK 19:19:19
+Bhudargad,Black,Rabi,Chickpea,JAKI 9218,DAP
+Ajra,Black,Kharif,Maize,NK 6240,NPK 19:19:19
+Ajra,Red,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Hatkanangale,Black,Rabi,Tur,BSMR 736,Organic Compost
+Karveer,Laterite,Kharif,Groundnut,TAG 24,Single Super Phosphate
+Gaganbawda,Alluvial,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Shahuwadi,Black,Kharif,Maize,DHM 117,NPK 20:20:0
+Hatkanangale,Black,Kharif,Soybean,JS 9305,NPK 12:32:16
+Hatkanangale,Black,Kharif,Tur,ICPL 87119,Organic Compost
+Panhala,Black,Kharif,Groundnut,TAG 24,Single Super Phosphate
+Hatkanangale,Alluvial,Rabi,Rice,IR 64,Urea
+Panhala,Laterite,Kharif,Rice,Sahyadri,Organic Compost
+Kagal,Laterite,Kharif,Wheat,Lok 1,Compost
+Kagal,Alluvial,Rabi,Sugarcane,Co 94008,Urea + DAP
+Bhudargad,Alluvial,Kharif,Wheat,Lok 1,Compost
+Bhudargad,Alluvial,Rabi,Chickpea,Digvijay,DAP
+Ajra,Black,Rabi,Rice,IR 64,Urea
+Ajra,Red,Kharif,Maize,DHM 117,Urea
+Gadhinglaj,Laterite,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Kagal,Alluvial,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Gadhinglaj,Alluvial,Kharif,Groundnut,TAG 24,NPK 20:20:0
+Karveer,Black,Kharif,Groundnut,JL 24,NPK 20:20:0
+Shirol,Black,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Karveer,Black,Rabi,Tur,BSMR 736,NPK 12:32:16
+Ajra,Alluvial,Rabi,Groundnut,JL 24,NPK 20:20:0
+Radhanagari,Laterite,Kharif,Tur,BSMR 736,NPK 12:32:16
+Kagal,Black,Kharif,Maize,NK 6240,Urea
+Panhala,Black,Kharif,Tur,ICPL 87119,DAP
+Gadhinglaj,Black,Rabi,Tur,ICPL 87119,DAP
+Hatkanangale,Alluvial,Kharif,Groundnut,TMV 7,NPK 20:20:0
+Radhanagari,Alluvial,Kharif,Soybean,MAUS 71,DAP
+Shirol,Red,Rabi,Maize,DHM 117,NPK 19:19:19
+Kagal,Red,Kharif,Tur,ICPL 87119,Organic Compost
+Chandgad,Laterite,Rabi,Rice,Sahyadri,Organic Compost
+Chandgad,Black,Kharif,Tur,ICPL 87119,Organic Compost
+Kagal,Laterite,Kharif,Chickpea,Vijay,DAP
+Shahuwadi,Black,Rabi,Maize,NK 6240,NPK 19:19:19
+Shirol,Alluvial,Rabi,Rice,Sahyadri,NPK 10:26:26
+Karveer,Alluvial,Rabi,Wheat,Lok 1,Urea + DAP
+Hatkanangale,Red,Kharif,Tur,ICPL 87119,Organic Compost
+Bhudargad,Laterite,Kharif,Tur,ICPL 87119,NPK 12:32:16
+Gaganbawda,Black,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Karveer,Alluvial,Rabi,Rice,Indrayani,NPK 10:26:26
+Shahuwadi,Red,Kharif,Rice,Sahyadri,Organic Compost
+Gaganbawda,Black,Kharif,Chickpea,Vijay,NPK 12:32:16
+Karveer,Black,Rabi,Soybean,JS 9305,Single Super Phosphate
+Panhala,Red,Rabi,Rice,Indrayani,Organic Compost
+Gadhinglaj,Laterite,Kharif,Groundnut,JL 24,Gypsum
+Ajra,Red,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Gadhinglaj,Laterite,Rabi,Groundnut,TAG 24,Gypsum
+Gadhinglaj,Black,Rabi,Tur,ICPL 87119,DAP
+Karveer,Red,Kharif,Maize,NK 6240,NPK 19:19:19
+Karveer,Laterite,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Shahuwadi,Red,Kharif,Chickpea,JAKI 9218,DAP
+Chandgad,Laterite,Rabi,Groundnut,JL 24,Single Super Phosphate
+Radhanagari,Laterite,Kharif,Wheat,HD 2189,Compost
+Shahuwadi,Black,Rabi,Chickpea,Vijay,DAP
+Shirol,Laterite,Rabi,Groundnut,TMV 7,Single Super Phosphate
+Gadhinglaj,Red,Rabi,Wheat,MACS 6222,Compost
+Chandgad,Alluvial,Kharif,Maize,DHM 117,NPK 19:19:19
+Shirol,Red,Kharif,Soybean,JS 335,Single Super Phosphate
+Panhala,Red,Kharif,Chickpea,JAKI 9218,DAP
+Kagal,Laterite,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Hatkanangale,Red,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Shahuwadi,Red,Rabi,Maize,DHM 117,NPK 19:19:19
+Karveer,Black,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Kagal,Alluvial,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Gadhinglaj,Alluvial,Kharif,Sugarcane,Co 94008,Urea + DAP
+Gaganbawda,Alluvial,Rabi,Sugarcane,Co 86032,NPK 19:19:19
+Shirol,Red,Rabi,Sugarcane,Co 86032,NPK 19:19:19
+Hatkanangale,Red,Rabi,Maize,DHM 117,NPK 20:20:0
+Radhanagari,Alluvial,Kharif,Wheat,HD 2189,Urea + DAP
+Kagal,Red,Rabi,Maize,NK 6240,Urea
+Radhanagari,Black,Kharif,Rice,IR 64,Urea
+Shahuwadi,Black,Kharif,Maize,DHM 117,Urea
+Shirol,Laterite,Kharif,Chickpea,Digvijay,Urea
+Gaganbawda,Black,Rabi,Sugarcane,Co 86032,Urea + DAP
+Shahuwadi,Red,Kharif,Tur,BDS 1,Organic Compost
+Shirol,Alluvial,Kharif,Groundnut,JL 24,Gypsum
+Hatkanangale,Laterite,Kharif,Chickpea,JAKI 9218,NPK 12:32:16
+Radhanagari,Black,Kharif,Chickpea,Digvijay,DAP
+Panhala,Black,Rabi,Tur,BSMR 736,NPK 12:32:16
+Gadhinglaj,Alluvial,Kharif,Wheat,HD 2189,NPK 20:20:0
+Gadhinglaj,Alluvial,Rabi,Groundnut,JL 24,Gypsum
+Panhala,Black,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Shahuwadi,Black,Kharif,Wheat,Lok 1,NPK 20:20:0
+Chandgad,Red,Rabi,Chickpea,JAKI 9218,DAP
+Radhanagari,Red,Kharif,Maize,Pioneer 3396,Urea
+Chandgad,Alluvial,Kharif,Tur,BSMR 736,Organic Compost
+Karveer,Alluvial,Rabi,Groundnut,TMV 7,Single Super Phosphate
+Hatkanangale,Black,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Bhudargad,Alluvial,Kharif,Chickpea,Digvijay,DAP
+Radhanagari,Alluvial,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Panhala,Red,Rabi,Rice,Sahyadri,Organic Compost
+Gadhinglaj,Red,Kharif,Rice,Sahyadri,NPK 10:26:26
+Kagal,Laterite,Rabi,Wheat,HD 2189,Urea + DAP
+Gadhinglaj,Black,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Shirol,Laterite,Kharif,Soybean,JS 335,NPK 12:32:16
+Kagal,Black,Rabi,Sugarcane,CoM 0265,NPK 14:28:14
+Hatkanangale,Red,Kharif,Wheat,MACS 6222,Urea + DAP
+Bhudargad,Red,Rabi,Wheat,Lok 1,Urea + DAP
+Bhudargad,Alluvial,Rabi,Rice,Indrayani,Organic Compost
+Panhala,Black,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Chandgad,Black,Kharif,Groundnut,TMV 7,Single Super Phosphate
+Bhudargad,Black,Kharif,Groundnut,JL 24,Single Super Phosphate
+Bhudargad,Red,Rabi,Rice,IR 64,NPK 10:26:26
+Shahuwadi,Black,Rabi,Groundnut,TAG 24,Single Super Phosphate
+Panhala,Alluvial,Rabi,Soybean,JS 9305,NPK 12:32:16
+Karveer,Black,Kharif,Wheat,Lok 1,Urea + DAP
+Panhala,Black,Kharif,Wheat,Lok 1,Urea + DAP
+Gadhinglaj,Alluvial,Kharif,Tur,BSMR 736,NPK 12:32:16
+Chandgad,Laterite,Kharif,Rice,IR 64,NPK 10:26:26
+Chandgad,Red,Kharif,Chickpea,Vijay,NPK 12:32:16
+Chandgad,Laterite,Rabi,Rice,Indrayani,NPK 10:26:26
+Gadhinglaj,Laterite,Kharif,Soybean,JS 9305,Single Super Phosphate
+Shahuwadi,Red,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Karveer,Laterite,Rabi,Chickpea,Vijay,NPK 12:32:16
+Gadhinglaj,Black,Rabi,Rice,IR 64,Organic Compost
+Hatkanangale,Black,Rabi,Wheat,MACS 6222,Urea + DAP
+Gaganbawda,Red,Rabi,Rice,Sahyadri,Organic Compost
+Hatkanangale,Black,Rabi,Maize,DHM 117,NPK 20:20:0
+Shirol,Red,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Radhanagari,Black,Kharif,Wheat,MACS 6222,Compost
+Ajra,Laterite,Kharif,Groundnut,TMV 7,Gypsum
+Radhanagari,Black,Kharif,Maize,NK 6240,NPK 20:20:0
+Panhala,Alluvial,Kharif,Rice,IR 64,Urea
+Kagal,Red,Kharif,Maize,DHM 117,NPK 20:20:0
+Hatkanangale,Black,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Hatkanangale,Red,Rabi,Soybean,JS 335,NPK 12:32:16
+Kagal,Alluvial,Kharif,Wheat,MACS 6222,Compost
+Gaganbawda,Red,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Radhanagari,Alluvial,Kharif,Wheat,Lok 1,Urea + DAP
+Gadhinglaj,Laterite,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Ajra,Black,Kharif,Maize,DHM 117,Urea
+Shahuwadi,Alluvial,Rabi,Tur,BDS 1,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Groundnut,JL 24,Gypsum
+Radhanagari,Red,Kharif,Tur,BSMR 736,Organic Compost
+Gadhinglaj,Black,Rabi,Tur,BDS 1,NPK 12:32:16
+Radhanagari,Laterite,Rabi,Chickpea,Digvijay,Urea
+Gaganbawda,Black,Rabi,Maize,NK 6240,Urea
+Karveer,Laterite,Kharif,Maize,DHM 117,Urea
+Radhanagari,Alluvial,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Shahuwadi,Black,Kharif,Rice,Sahyadri,NPK 10:26:26
+Shirol,Alluvial,Rabi,Wheat,Lok 1,NPK 20:20:0
+Shirol,Laterite,Kharif,Maize,NK 6240,NPK 20:20:0
+Ajra,Black,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Shirol,Red,Kharif,Groundnut,TAG 24,Single Super Phosphate
+Ajra,Laterite,Kharif,Chickpea,Vijay,DAP
+Shahuwadi,Laterite,Kharif,Maize,NK 6240,Urea
+Bhudargad,Red,Kharif,Rice,Indrayani,Organic Compost
+Panhala,Laterite,Rabi,Maize,DHM 117,Urea
+Gadhinglaj,Black,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Ajra,Alluvial,Kharif,Rice,Indrayani,Urea
+Shahuwadi,Red,Rabi,Maize,DHM 117,Urea
+Radhanagari,Laterite,Kharif,Rice,Sahyadri,Urea
+Hatkanangale,Laterite,Rabi,Soybean,JS 335,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Wheat,MACS 6222,Urea + DAP
+Hatkanangale,Black,Kharif,Soybean,MAUS 71,DAP
+Shahuwadi,Red,Kharif,Tur,BDS 1,Organic Compost
+Chandgad,Black,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Chandgad,Alluvial,Kharif,Groundnut,TMV 7,NPK 20:20:0
+Gaganbawda,Alluvial,Rabi,Soybean,JS 335,NPK 12:32:16
+Kagal,Black,Rabi,Maize,DHM 117,Urea
+Gadhinglaj,Black,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Kagal,Laterite,Rabi,Rice,Sahyadri,Urea
+Radhanagari,Laterite,Rabi,Soybean,JS 9305,Single Super Phosphate
+Karveer,Black,Kharif,Sugarcane,Co 86032,Urea + DAP
+Gadhinglaj,Alluvial,Kharif,Tur,ICPL 87119,Organic Compost
+Hatkanangale,Black,Kharif,Wheat,HD 2189,Compost
+Panhala,Alluvial,Rabi,Chickpea,Digvijay,DAP
+Gaganbawda,Red,Rabi,Maize,DHM 117,Urea
+Karveer,Black,Kharif,Rice,Sahyadri,Organic Compost
+Shirol,Alluvial,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Gadhinglaj,Black,Kharif,Wheat,Lok 1,Urea + DAP
+Ajra,Red,Rabi,Rice,Sahyadri,Organic Compost
+Radhanagari,Laterite,Kharif,Soybean,JS 335,DAP
+Hatkanangale,Black,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Gaganbawda,Black,Rabi,Wheat,HD 2189,NPK 20:20:0
+Karveer,Red,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Karveer,Laterite,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Shirol,Red,Rabi,Soybean,MAUS 71,DAP
+Radhanagari,Black,Kharif,Wheat,Lok 1,NPK 20:20:0
+Kagal,Black,Kharif,Sugarcane,Co 94008,NPK 14:28:14
+Gadhinglaj,Black,Kharif,Maize,NK 6240,NPK 20:20:0
+Shahuwadi,Laterite,Kharif,Rice,Indrayani,NPK 10:26:26
+Shirol,Red,Kharif,Rice,IR 64,Organic Compost
+Ajra,Laterite,Kharif,Soybean,MAUS 71,Single Super Phosphate
+Shirol,Black,Kharif,Wheat,HD 2189,Urea + DAP
+Radhanagari,Alluvial,Rabi,Soybean,JS 335,NPK 12:32:16
+Shirol,Red,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Ajra,Red,Rabi,Soybean,JS 335,DAP
+Kagal,Alluvial,Kharif,Soybean,JS 9305,NPK 12:32:16
+Shirol,Black,Kharif,Wheat,HD 2189,Compost
+Chandgad,Black,Rabi,Rice,Indrayani,NPK 10:26:26
+Bhudargad,Red,Rabi,Chickpea,Digvijay,NPK 12:32:16
+Shahuwadi,Alluvial,Rabi,Soybean,JS 335,Single Super Phosphate
+Hatkanangale,Alluvial,Kharif,Soybean,JS 335,DAP
+Karveer,Alluvial,Rabi,Sugarcane,Co 94008,Urea + DAP
+Radhanagari,Black,Kharif,Chickpea,JAKI 9218,NPK 12:32:16
+Bhudargad,Red,Kharif,Maize,NK 6240,NPK 19:19:19
+Panhala,Black,Kharif,Groundnut,TMV 7,Gypsum
+Panhala,Laterite,Rabi,Groundnut,JL 24,Single Super Phosphate
+Kagal,Alluvial,Rabi,Groundnut,JL 24,Gypsum
+Radhanagari,Laterite,Kharif,Groundnut,JL 24,Single Super Phosphate
+Hatkanangale,Black,Kharif,Chickpea,Vijay,NPK 12:32:16
+Shahuwadi,Black,Kharif,Rice,Indrayani,Urea
+Radhanagari,Laterite,Rabi,Maize,NK 6240,Urea
+Radhanagari,Black,Rabi,Groundnut,TAG 24,Single Super Phosphate
+Karveer,Laterite,Kharif,Wheat,HD 2189,Urea + DAP
+Chandgad,Laterite,Rabi,Rice,Sahyadri,Urea
+Hatkanangale,Alluvial,Rabi,Wheat,HD 2189,NPK 20:20:0
+Shirol,Black,Rabi,Maize,Pioneer 3396,NPK 20:20:0
+Gaganbawda,Laterite,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Ajra,Black,Kharif,Tur,BDS 1,Organic Compost
+Shahuwadi,Alluvial,Rabi,Soybean,JS 9305,Single Super Phosphate
+Gadhinglaj,Laterite,Kharif,Chickpea,JAKI 9218,DAP
+Kagal,Black,Kharif,Tur,BDS 1,NPK 12:32:16
+Chandgad,Black,Kharif,Soybean,JS 9305,Single Super Phosphate
+Panhala,Laterite,Kharif,Sugarcane,Co 94008,NPK 14:28:14
+Hatkanangale,Black,Kharif,Rice,Indrayani,NPK 10:26:26
+Shahuwadi,Black,Rabi,Sugarcane,Co 94008,NPK 14:28:14
+Hatkanangale,Red,Rabi,Maize,NK 6240,NPK 20:20:0
+Ajra,Laterite,Rabi,Soybean,JS 335,NPK 12:32:16
+Chandgad,Red,Rabi,Groundnut,JL 24,Single Super Phosphate
+Hatkanangale,Red,Kharif,Maize,NK 6240,Urea
+Ajra,Alluvial,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Panhala,Red,Rabi,Soybean,JS 9305,DAP
+Karveer,Laterite,Kharif,Chickpea,Vijay,DAP
+Gaganbawda,Red,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Hatkanangale,Black,Kharif,Soybean,JS 9305,NPK 12:32:16
+Kagal,Red,Rabi,Rice,IR 64,Organic Compost
+Shirol,Red,Kharif,Chickpea,JAKI 9218,NPK 12:32:16
+Panhala,Laterite,Kharif,Wheat,Lok 1,Urea + DAP
+Panhala,Laterite,Kharif,Rice,Sahyadri,Urea
+Gadhinglaj,Laterite,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Kagal,Black,Rabi,Rice,Indrayani,Organic Compost
+Bhudargad,Alluvial,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Ajra,Laterite,Rabi,Maize,DHM 117,NPK 19:19:19
+Chandgad,Alluvial,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Gadhinglaj,Alluvial,Rabi,Rice,Indrayani,Organic Compost
+Gadhinglaj,Laterite,Kharif,Chickpea,JAKI 9218,DAP
+Radhanagari,Red,Kharif,Soybean,JS 9305,NPK 12:32:16
+Bhudargad,Laterite,Kharif,Sugarcane,Co 86032,NPK 19:19:19
+Gadhinglaj,Black,Kharif,Soybean,JS 9305,DAP
+Hatkanangale,Alluvial,Rabi,Tur,BSMR 736,NPK 12:32:16
+Panhala,Laterite,Rabi,Soybean,JS 9305,Single Super Phosphate
+Gaganbawda,Alluvial,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Hatkanangale,Alluvial,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Kagal,Black,Rabi,Maize,DHM 117,Urea
+Shahuwadi,Laterite,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Bhudargad,Laterite,Kharif,Wheat,Lok 1,Compost
+Karveer,Laterite,Kharif,Tur,BDS 1,NPK 12:32:16
+Kagal,Red,Kharif,Sugarcane,Co 94008,Urea + DAP
+Karveer,Laterite,Kharif,Groundnut,TAG 24,Single Super Phosphate
+Panhala,Red,Rabi,Chickpea,JAKI 9218,DAP
+Panhala,Red,Rabi,Soybean,MAUS 71,Single Super Phosphate
+Shirol,Black,Rabi,Tur,BDS 1,NPK 12:32:16
+Hatkanangale,Laterite,Kharif,Tur,BDS 1,Organic Compost
+Ajra,Laterite,Rabi,Wheat,Lok 1,Urea + DAP
+Gaganbawda,Black,Rabi,Groundnut,JL 24,Single Super Phosphate
+Shahuwadi,Black,Rabi,Soybean,JS 335,DAP
+Shirol,Red,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Hatkanangale,Black,Rabi,Groundnut,JL 24,NPK 20:20:0
+Panhala,Alluvial,Rabi,Chickpea,Vijay,DAP
+Kagal,Laterite,Kharif,Wheat,Lok 1,Urea + DAP
+Radhanagari,Alluvial,Kharif,Maize,NK 6240,NPK 19:19:19
+Shahuwadi,Alluvial,Kharif,Groundnut,TMV 7,Gypsum
+Radhanagari,Red,Rabi,Sugarcane,CoM 0265,NPK 19:19:19
+Hatkanangale,Laterite,Kharif,Tur,BSMR 736,DAP
+Panhala,Black,Rabi,Maize,DHM 117,NPK 19:19:19
+Panhala,Red,Kharif,Sugarcane,Co 86032,NPK 19:19:19
+Hatkanangale,Laterite,Rabi,Wheat,Lok 1,Urea + DAP
+Shirol,Laterite,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Gadhinglaj,Black,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Karveer,Red,Rabi,Sugarcane,Co 94008,NPK 14:28:14
+Gadhinglaj,Red,Rabi,Wheat,Lok 1,NPK 20:20:0
+Shirol,Alluvial,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Shahuwadi,Laterite,Rabi,Groundnut,TAG 24,Gypsum
+Gadhinglaj,Black,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Panhala,Red,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Shahuwadi,Black,Kharif,Chickpea,Vijay,Urea
+Gadhinglaj,Alluvial,Kharif,Wheat,HD 2189,Urea + DAP
+Chandgad,Black,Rabi,Groundnut,TAG 24,Single Super Phosphate
+Hatkanangale,Red,Rabi,Rice,Sahyadri,NPK 10:26:26
+Panhala,Laterite,Kharif,Chickpea,Vijay,NPK 12:32:16
+Shahuwadi,Alluvial,Kharif,Wheat,Lok 1,NPK 20:20:0
+Gadhinglaj,Laterite,Kharif,Rice,Sahyadri,Urea
+Gaganbawda,Alluvial,Rabi,Rice,Indrayani,Urea
+Shirol,Black,Rabi,Sugarcane,Co 94008,Urea + DAP
+Gadhinglaj,Laterite,Kharif,Wheat,MACS 6222,Urea + DAP
+Shahuwadi,Alluvial,Kharif,Rice,Indrayani,Urea
+Radhanagari,Red,Rabi,Groundnut,TMV 7,Gypsum
+Bhudargad,Black,Rabi,Rice,IR 64,Organic Compost
+Gadhinglaj,Laterite,Kharif,Rice,IR 64,Urea
+Kagal,Red,Rabi,Wheat,Lok 1,Urea + DAP
+Bhudargad,Alluvial,Kharif,Groundnut,TAG 24,Gypsum
+Gadhinglaj,Alluvial,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Ajra,Laterite,Rabi,Sugarcane,Co 94008,NPK 14:28:14
+Karveer,Red,Kharif,Wheat,Lok 1,Compost
+Hatkanangale,Alluvial,Kharif,Wheat,MACS 6222,Urea + DAP
+Ajra,Red,Rabi,Sugarcane,Co 94008,Urea + DAP
+Bhudargad,Black,Rabi,Soybean,JS 335,DAP
+Gadhinglaj,Alluvial,Kharif,Chickpea,Vijay,Urea
+Gaganbawda,Black,Rabi,Groundnut,TMV 7,Gypsum
+Shirol,Black,Kharif,Chickpea,Vijay,NPK 12:32:16
+Bhudargad,Red,Rabi,Wheat,MACS 6222,NPK 20:20:0
+Gadhinglaj,Laterite,Kharif,Soybean,JS 335,Single Super Phosphate
+Gaganbawda,Alluvial,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Gadhinglaj,Black,Kharif,Sugarcane,Co 94008,Urea + DAP
+Ajra,Alluvial,Kharif,Groundnut,TAG 24,NPK 20:20:0
+Ajra,Alluvial,Kharif,Soybean,JS 9305,NPK 12:32:16
+Kagal,Red,Rabi,Tur,BDS 1,NPK 12:32:16
+Bhudargad,Laterite,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Bhudargad,Laterite,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Chandgad,Laterite,Rabi,Rice,Indrayani,NPK 10:26:26
+Radhanagari,Laterite,Rabi,Chickpea,Digvijay,Urea
+Panhala,Alluvial,Rabi,Groundnut,TAG 24,Gypsum
+Radhanagari,Laterite,Rabi,Maize,Pioneer 3396,Urea
+Chandgad,Black,Kharif,Soybean,JS 9305,NPK 12:32:16
+Radhanagari,Laterite,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Radhanagari,Laterite,Kharif,Soybean,JS 335,DAP
+Bhudargad,Laterite,Rabi,Groundnut,TAG 24,Gypsum
+Gaganbawda,Black,Rabi,Tur,BSMR 736,NPK 12:32:16
+Kagal,Laterite,Rabi,Maize,NK 6240,NPK 19:19:19
+Chandgad,Red,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Kagal,Laterite,Rabi,Groundnut,TMV 7,Single Super Phosphate
+Shirol,Alluvial,Rabi,Groundnut,TAG 24,NPK 20:20:0
+Kagal,Black,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Kagal,Alluvial,Rabi,Chickpea,JAKI 9218,Urea
+Radhanagari,Black,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Ajra,Red,Rabi,Groundnut,JL 24,Single Super Phosphate
+Gaganbawda,Black,Kharif,Tur,BDS 1,DAP
+Hatkanangale,Red,Rabi,Rice,Indrayani,NPK 10:26:26
+Karveer,Alluvial,Kharif,Chickpea,JAKI 9218,Urea
+Bhudargad,Black,Rabi,Groundnut,TAG 24,Gypsum
+Shahuwadi,Alluvial,Rabi,Rice,IR 64,Organic Compost
+Gadhinglaj,Alluvial,Kharif,Maize,Pioneer 3396,NPK 19:19:19
+Chandgad,Laterite,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Shahuwadi,Alluvial,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Bhudargad,Red,Kharif,Soybean,MAUS 71,Single Super Phosphate
+Panhala,Red,Kharif,Wheat,Lok 1,Compost
+Gadhinglaj,Laterite,Rabi,Maize,NK 6240,NPK 20:20:0
+Panhala,Red,Rabi,Maize,DHM 117,Urea
+Radhanagari,Laterite,Rabi,Chickpea,Digvijay,DAP
+Radhanagari,Laterite,Kharif,Rice,Sahyadri,NPK 10:26:26
+Kagal,Black,Kharif,Groundnut,TAG 24,Gypsum
+Gaganbawda,Laterite,Kharif,Wheat,Lok 1,Compost
+Bhudargad,Red,Rabi,Wheat,Lok 1,Compost
+Radhanagari,Laterite,Rabi,Rice,IR 64,Organic Compost
+Radhanagari,Black,Kharif,Groundnut,TMV 7,Single Super Phosphate
+Kagal,Black,Kharif,Wheat,HD 2189,NPK 20:20:0
+Chandgad,Red,Rabi,Rice,IR 64,NPK 10:26:26
+Gadhinglaj,Red,Kharif,Maize,DHM 117,Urea
+Panhala,Alluvial,Rabi,Soybean,JS 335,Single Super Phosphate
+Gaganbawda,Red,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Ajra,Laterite,Rabi,Wheat,HD 2189,Urea + DAP
+Radhanagari,Black,Rabi,Soybean,JS 9305,DAP
+Radhanagari,Laterite,Rabi,Wheat,MACS 6222,Compost
+Gadhinglaj,Red,Rabi,Wheat,HD 2189,NPK 20:20:0
+Kagal,Laterite,Rabi,Sugarcane,Co 94008,Urea + DAP
+Shahuwadi,Black,Kharif,Tur,BDS 1,NPK 12:32:16
+Shahuwadi,Laterite,Kharif,Maize,NK 6240,NPK 19:19:19
+Radhanagari,Alluvial,Rabi,Tur,BDS 1,NPK 12:32:16
+Chandgad,Laterite,Rabi,Rice,Indrayani,Organic Compost
+Bhudargad,Laterite,Rabi,Wheat,HD 2189,NPK 20:20:0
+Shirol,Laterite,Rabi,Groundnut,JL 24,Gypsum
+Hatkanangale,Black,Rabi,Chickpea,JAKI 9218,Urea
+Gadhinglaj,Alluvial,Kharif,Wheat,Lok 1,Compost
+Shirol,Alluvial,Kharif,Sugarcane,Co 94008,NPK 19:19:19
+Hatkanangale,Black,Kharif,Soybean,JS 335,Single Super Phosphate
+Gaganbawda,Black,Kharif,Chickpea,Digvijay,NPK 12:32:16
+Panhala,Alluvial,Kharif,Rice,Indrayani,NPK 10:26:26
+Bhudargad,Laterite,Rabi,Soybean,MAUS 71,Single Super Phosphate
+Kagal,Red,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Shirol,Red,Kharif,Chickpea,Vijay,DAP
+Shahuwadi,Black,Rabi,Tur,BDS 1,Organic Compost
+Chandgad,Red,Kharif,Sugarcane,Co 94008,Urea + DAP
+Ajra,Black,Rabi,Tur,BSMR 736,NPK 12:32:16
+Gaganbawda,Black,Kharif,Rice,IR 64,NPK 10:26:26
+Gaganbawda,Black,Rabi,Sugarcane,Co 94008,NPK 19:19:19
+Shahuwadi,Black,Rabi,Chickpea,Digvijay,NPK 12:32:16
+Kagal,Laterite,Rabi,Wheat,Lok 1,Compost
+Kagal,Red,Rabi,Wheat,HD 2189,NPK 20:20:0
+Shahuwadi,Laterite,Kharif,Sugarcane,CoM 0265,NPK 14:28:14
+Bhudargad,Red,Rabi,Groundnut,TMV 7,Single Super Phosphate
+Gadhinglaj,Laterite,Rabi,Groundnut,TAG 24,Gypsum
+Gaganbawda,Black,Kharif,Soybean,JS 9305,NPK 12:32:16
+Shahuwadi,Alluvial,Rabi,Rice,Indrayani,Urea
+Panhala,Red,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Radhanagari,Laterite,Rabi,Maize,NK 6240,Urea
+Hatkanangale,Red,Kharif,Chickpea,JAKI 9218,DAP
+Shirol,Red,Kharif,Chickpea,Vijay,DAP
+Shahuwadi,Black,Kharif,Soybean,JS 335,NPK 12:32:16
+Shahuwadi,Black,Rabi,Chickpea,Vijay,Urea
+Karveer,Laterite,Rabi,Maize,DHM 117,NPK 20:20:0
+Shahuwadi,Laterite,Kharif,Maize,Pioneer 3396,NPK 20:20:0
+Hatkanangale,Alluvial,Kharif,Soybean,JS 9305,Single Super Phosphate
+Gadhinglaj,Black,Rabi,Wheat,Lok 1,Urea + DAP
+Bhudargad,Laterite,Rabi,Sugarcane,CoM 0265,Urea + DAP
+Karveer,Black,Kharif,Sugarcane,Co 94008,NPK 14:28:14
+Gadhinglaj,Red,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Gaganbawda,Laterite,Rabi,Tur,BSMR 736,NPK 12:32:16
+Karveer,Red,Kharif,Rice,Indrayani,Urea
+Bhudargad,Laterite,Kharif,Rice,IR 64,NPK 10:26:26
+Shirol,Black,Kharif,Wheat,Lok 1,Urea + DAP
+Shirol,Red,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Karveer,Black,Kharif,Groundnut,JL 24,Single Super Phosphate
+Radhanagari,Alluvial,Kharif,Groundnut,TAG 24,Gypsum
+Karveer,Red,Rabi,Sugarcane,Co 94008,NPK 14:28:14
+Bhudargad,Laterite,Rabi,Groundnut,JL 24,NPK 20:20:0
+Radhanagari,Red,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Radhanagari,Laterite,Kharif,Groundnut,JL 24,NPK 20:20:0
+Shahuwadi,Black,Kharif,Maize,DHM 117,Urea
+Hatkanangale,Red,Kharif,Maize,DHM 117,Urea
+Shahuwadi,Black,Rabi,Groundnut,TMV 7,Gypsum
+Kagal,Alluvial,Rabi,Rice,Indrayani,Organic Compost
+Radhanagari,Laterite,Rabi,Rice,IR 64,Organic Compost
+Radhanagari,Alluvial,Rabi,Soybean,MAUS 71,NPK 12:32:16
+Radhanagari,Laterite,Kharif,Wheat,Lok 1,Urea + DAP
+Chandgad,Alluvial,Kharif,Chickpea,Digvijay,Urea
+Shahuwadi,Laterite,Kharif,Wheat,MACS 6222,Urea + DAP
+Panhala,Laterite,Rabi,Soybean,JS 9305,Single Super Phosphate
+Hatkanangale,Laterite,Rabi,Sugarcane,Co 94008,Urea + DAP
+Panhala,Alluvial,Rabi,Wheat,MACS 6222,Compost
+Kagal,Black,Kharif,Chickpea,JAKI 9218,Urea
+Ajra,Alluvial,Kharif,Tur,BDS 1,Organic Compost
+Gadhinglaj,Laterite,Rabi,Soybean,MAUS 71,DAP
+Karveer,Alluvial,Rabi,Groundnut,JL 24,NPK 20:20:0
+Kagal,Red,Rabi,Rice,Indrayani,Urea
+Bhudargad,Alluvial,Rabi,Wheat,MACS 6222,Compost
+Panhala,Black,Rabi,Tur,ICPL 87119,NPK 12:32:16
+Shahuwadi,Black,Kharif,Maize,DHM 117,NPK 19:19:19
+Gaganbawda,Alluvial,Kharif,Rice,IR 64,Urea
+Karveer,Alluvial,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Panhala,Red,Rabi,Maize,NK 6240,NPK 20:20:0
+Gadhinglaj,Alluvial,Kharif,Maize,NK 6240,NPK 19:19:19
+Shirol,Alluvial,Rabi,Groundnut,TMV 7,NPK 20:20:0
+Shahuwadi,Red,Rabi,Tur,ICPL 87119,DAP
+Ajra,Laterite,Rabi,Chickpea,Digvijay,Urea
+Kagal,Black,Rabi,Maize,DHM 117,Urea
+Gadhinglaj,Black,Kharif,Tur,BDS 1,NPK 12:32:16
+Panhala,Alluvial,Kharif,Tur,BSMR 736,NPK 12:32:16
+Bhudargad,Black,Rabi,Wheat,HD 2189,NPK 20:20:0
+Bhudargad,Alluvial,Rabi,Tur,BSMR 736,Organic Compost
+Bhudargad,Black,Kharif,Tur,ICPL 87119,Organic Compost
+Chandgad,Black,Kharif,Sugarcane,Co 86032,Urea + DAP
+Panhala,Red,Kharif,Rice,Sahyadri,Urea
+Radhanagari,Black,Kharif,Sugarcane,Co 86032,NPK 14:28:14
+Shahuwadi,Alluvial,Kharif,Soybean,JS 9305,DAP
+Shirol,Alluvial,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Kagal,Laterite,Kharif,Rice,Sahyadri,NPK 10:26:26
+Chandgad,Alluvial,Rabi,Maize,NK 6240,NPK 19:19:19
+Shirol,Black,Rabi,Soybean,MAUS 71,Single Super Phosphate
+Bhudargad,Alluvial,Kharif,Rice,Sahyadri,Organic Compost
+Hatkanangale,Black,Rabi,Groundnut,JL 24,NPK 20:20:0
+Bhudargad,Black,Kharif,Maize,DHM 117,Urea
+Shirol,Laterite,Rabi,Chickpea,JAKI 9218,NPK 12:32:16
+Shahuwadi,Red,Kharif,Soybean,JS 9305,NPK 12:32:16
+Kagal,Laterite,Rabi,Wheat,Lok 1,Urea + DAP
+Ajra,Black,Kharif,Groundnut,TAG 24,NPK 20:20:0
+Karveer,Red,Rabi,Soybean,JS 335,NPK 12:32:16
+Gadhinglaj,Black,Rabi,Rice,Indrayani,Organic Compost
+Panhala,Alluvial,Rabi,Groundnut,TMV 7,Gypsum
+Hatkanangale,Black,Rabi,Sugarcane,Co 94008,Urea + DAP
+Panhala,Laterite,Rabi,Sugarcane,Co 86032,NPK 14:28:14
+Karveer,Black,Kharif,Groundnut,TAG 24,Gypsum
+Karveer,Alluvial,Rabi,Wheat,HD 2189,Compost
+Radhanagari,Alluvial,Rabi,Rice,IR 64,Urea
+Chandgad,Red,Kharif,Rice,IR 64,Urea
+Gadhinglaj,Black,Kharif,Wheat,HD 2189,Compost
+Kagal,Alluvial,Rabi,Wheat,HD 2189,Compost
+Panhala,Alluvial,Rabi,Chickpea,JAKI 9218,Urea
+Radhanagari,Red,Kharif,Chickpea,Digvijay,DAP
+Ajra,Laterite,Kharif,Chickpea,Digvijay,DAP
+Ajra,Alluvial,Rabi,Rice,Indrayani,Urea
+Radhanagari,Black,Kharif,Soybean,JS 9305,Single Super Phosphate
+Karveer,Red,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Chandgad,Red,Rabi,Wheat,Lok 1,Compost
+Gadhinglaj,Black,Kharif,Wheat,Lok 1,Compost
+Ajra,Alluvial,Kharif,Maize,Pioneer 3396,Urea
+Radhanagari,Black,Kharif,Sugarcane,CoM 0265,Urea + DAP
+Shahuwadi,Laterite,Rabi,Maize,DHM 117,NPK 20:20:0
+Hatkanangale,Red,Kharif,Wheat,MACS 6222,NPK 20:20:0
+Panhala,Alluvial,Rabi,Sugarcane,Co 94008,Urea + DAP
+Gaganbawda,Red,Kharif,Rice,IR 64,NPK 10:26:26
+Hatkanangale,Laterite,Kharif,Wheat,MACS 6222,Compost
+Ajra,Alluvial,Kharif,Soybean,JS 335,NPK 12:32:16
+Ajra,Red,Kharif,Soybean,MAUS 71,NPK 12:32:16
+Bhudargad,Red,Kharif,Soybean,MAUS 71,DAP
+Chandgad,Alluvial,Rabi,Groundnut,JL 24,Single Super Phosphate
+Hatkanangale,Alluvial,Kharif,Rice,Indrayani,Organic Compost
+Kagal,Red,Kharif,Sugarcane,CoM 0265,NPK 19:19:19
+Gadhinglaj,Laterite,Kharif,Rice,Indrayani,Urea
+Shahuwadi,Black,Rabi,Groundnut,TMV 7,Single Super Phosphate
+Panhala,Alluvial,Rabi,Tur,BSMR 736,Organic Compost

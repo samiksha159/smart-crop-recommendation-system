@@ -1,0 +1,71 @@
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #1b5e20;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+.page {
+    margin-top: 100px;
+
+
+}
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("/static/images/farm_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: rgb(9, 8, 8);
+}
+
+
+
+.main-container {
+    width: 500px;              /* container width */
+    margin: 100px auto;        /* centers horizontally */
+    padding: 30px;
+    background-color: rgb(250, 247, 247);   /* optional */
+    border-radius: 10px;       /* optional */
+}
+.main-container h2,
+.main-container label {
+    color: black;
+}
+
+.main-container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background-color: #2e7d32;   /* green */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.main-container button:hover {
+    background-color: #1b5e20;   /* darker green on hover */
+}
+.result-box {
+    color: black;
+}
